@@ -1,0 +1,33 @@
+# AWS credentials - NEVER upload these!
+.aws/
+credentials
+*.pem
+*.key
+
+# Report output (contains sensitive account info)
+iam_security_report.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
