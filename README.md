@@ -191,8 +191,8 @@ aws-iam-security-auditor/
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/yourprofile)
+- GitHub: https://github.com/AKHILESHKOTEGAR
+- LinkedIn: https://www.linkedin.com/in/akhilesh-kotegar-489890249/
 
 ---
 
